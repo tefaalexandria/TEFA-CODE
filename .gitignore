@@ -1,0 +1,18 @@
+# مفاتيح التوقيع — ممنوع ترفع على الريبو
+tools/keystore.jks
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# مخرجات البناء
+build/
+*.apk
+*.aab
+*.idsig
+
+# ملفات النظام والمحرر
+.DS_Store
+Thumbs.db
+*.iml
+.idea/

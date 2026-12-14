@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF070D1A</color>
+    <color name="surface">#FF0F1728</color>
+    <color name="surface2">#FF131C2E</color>
+    <color name="stroke">#FF22304C</color>
+    <color name="gold">#FFD4AF37</color>
+    <color name="gold_lt">#FFF0D585</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="muted">#FF8A9AB5</color>
+    <color name="danger">#FFE36B6B</color>
+</resources>

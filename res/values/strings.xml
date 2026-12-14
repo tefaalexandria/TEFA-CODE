@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TEFA CODE</string>
+    <string name="app_sub">مولّد أكواد QR</string>
+    <string name="history">السجل</string>
+    <string name="type_label">نوع الكود</string>
+    <string name="mode_text">نص / رابط</string>
+    <string name="mode_contact">جهة اتصال</string>
+    <string name="mode_wifi">واي فاي</string>
+    <string name="generate">إنشاء كود QR</string>
+    <string name="hint_text">اكتب أي بيانات… رقم، رابط، رسالة، أي حاجة</string>
+    <string name="hint_name">الاسم</string>
+    <string name="hint_phone">الموبايل</string>
+    <string name="hint_email">الإيميل</string>
+    <string name="hint_company">الشركة / النشاط</string>
+    <string name="hint_address">العنوان</string>
+    <string name="hint_note">ملاحظات</string>
+    <string name="hint_ssid">اسم الشبكة (SSID)</string>
+    <string name="hint_pass">الباسورد</string>
+    <string name="back">رجوع</string>
+    <string name="save_gallery">حفظ في المعرض</string>
+    <string name="share">مشاركة</string>
+    <string name="copy">نسخ البيانات</string>
+    <string name="hint_scan">أي حد يمسح الكود بكاميرا الموبايل هتظهرله البيانات دي على طول</string>
+    <string name="data_label">البيانات المخزّنة في الكود</string>
+    <string name="empty_history">مفيش أكواد محفوظة لحد دلوقتي</string>
+    <string name="empty_history_sub">أول ما تعمل كود، هيتسجل هنا تلقائي</string>
+</resources>
